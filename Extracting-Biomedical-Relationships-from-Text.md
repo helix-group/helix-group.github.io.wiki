@@ -11,7 +11,7 @@ Ensemble Biclustering for Classification available in supplementary data on Zeno
 Gene-Gene application for Deepdive available on GitHub [link: https://github.com/edoughty/deepdive_genegene_app] 
 
 Project summary:
-Publication of results is the primary goal of all scientific research. With this focus on publication, literature has become the ultimate source of all known information about drugs, genes, and other biomedical entities. While high quality curated databases provide structured relationships for browsing and download, the majority of these relationships remain buried int the biomedical literature. Our lab is focused on developing text mining approaches for extracting these biomedical relationships from text, both in an unsupervised and supervised manner.
+Publication of results is the primary goal of all scientific research. With this focus on publication, the biomedical literature has become the ultimate source of all known information about drugs, genes, and other biomedical entities. While high quality curated databases provide structured relationships for browsing and download, the majority of these relationships remain buried int the biomedical literature. Our lab is focused on developing text mining approaches for extracting these biomedical relationships from text, both in an unsupervised and supervised manner.
 
 Recent algorithms and text mining tools include:
 * the Ensemble Biclustering for Classification (EBC) algorithm to automatically cluster biomedical relationships from text
