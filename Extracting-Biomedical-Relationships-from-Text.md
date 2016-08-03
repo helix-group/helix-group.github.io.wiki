@@ -16,3 +16,5 @@ Publication of results is the primary goal of all scientific research. With this
 Recent algorithms and text mining tools include:
 * the Ensemble Biclustering for Classification (EBC) algorithm to automatically cluster biomedical relationships from text
 * a gene-gene extractor for the system DeepDive (collaboration with Chris's Re at Stanford University).
+
+More information about DeepDive can be found at deepdive.stanford.edu
