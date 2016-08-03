@@ -1,4 +1,4 @@
-PICTURE:  
+PICTURE:  software-fragfeature.tiff
 
 Title: FragFEATURE
 
