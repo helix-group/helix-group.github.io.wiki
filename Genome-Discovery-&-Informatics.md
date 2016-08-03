@@ -1,17 +1,17 @@
 Project Title:  Genome Discovery & Informatics
 
-	• Picture:
+	• Picture: 2298f3.jpg on google drive
 
 
-	• Goal (1 sentence):  We aim to learn about the genetics of drug response and disease susceptability using the experimental capabilities of modern genomics, while developing new methods for data analysis.
 
-	• Funding (if applicable): 
+Goal (1 sentence):  We aim to learn about the genetics of drug response and disease susceptability using the experimental capabilities of modern genomics, while developing new methods for data analysis.
 
-PARSA Foundation  (http://www.parsacf.org/Page/1)
+Funding (if applicable): 
+* PARSA Foundation  (http://www.parsacf.org/Page/1)
 
-	• Links (software, data, etc.): 
+Links (software, data, etc.): 
 
-Iran Genome Project (http://irangenes.com)
+* Iran Genome Project (http://irangenes.com)
 
 
 Introduction: (4-8 sentences summary of projects that are carefully worded.)
