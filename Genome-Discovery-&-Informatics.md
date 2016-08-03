@@ -1,6 +1,6 @@
 Project Title:  Genome Discovery & Informatics
 
-	• Picture: 2298f3.jpg on google drive
+	• Picture: project-genome-discovery.jpg on google drive
 
 
 
